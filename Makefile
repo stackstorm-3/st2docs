@@ -35,7 +35,7 @@ ifneq (,$(findstring dev,$(ST2_BRANCH)))
 	ST2_BRANCH := master
 endif
 
-PIP_VERSION := $(shell curl --silent https://raw.githubusercontent.com/StackStorm/st2/$(ST2_BRANCH)/Makefile | grep 'PIP_VERSION ?= ' | awk '{ print $$3 }')
+PIP_VERSION := $(shell curl --silent https://raw.githubusercontent.com/stackstorm-3/st2/$(ST2_BRANCH)/Makefile | grep 'PIP_VERSION ?= ' | awk '{ print $$3 }')
 PIP_OPTIONS := $(ST2_PIP_OPTIONS)
 
 ifndef PIP_OPTIONS

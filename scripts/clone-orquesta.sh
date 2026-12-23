@@ -10,7 +10,7 @@ fi
 REQUIRED_BRANCH="master"
 
 echo "Cloning branch $REQUIRED_BRANCH of orquesta..."
-git clone -b $REQUIRED_BRANCH https://github.com/StackStorm/orquesta.git ${REPO_DIR}
+git clone -b $REQUIRED_BRANCH https://github.com/stackstorm-3/orquesta.git ${REPO_DIR}
 
 echo "Copying files to local st2docs repo..."
 cp ${REPO_DIR}/docs/source/overview.rst ./docs/source/orquesta/overview.rst

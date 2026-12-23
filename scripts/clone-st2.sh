@@ -18,4 +18,4 @@ case $docs_version in
 esac
 
 echo "Cloning branch $REQUIRED_BRANCH of st2"
-git clone -b $REQUIRED_BRANCH --depth 1 https://github.com/StackStorm/st2.git st2
+git clone -b $REQUIRED_BRANCH --depth 1 https://github.com/stackstorm-3/st2.git st2
