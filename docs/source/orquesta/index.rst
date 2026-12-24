@@ -17,5 +17,6 @@ does not require a separate authentication system and database like Mistral did.
    Expressions and Context <expressions>
    StackStorm Runtime <stackstorm>
    Workflow Operations <operations>
+   Workflow Testing <testing>
    Upcoming Features <upcoming>
    Development <development/index>
