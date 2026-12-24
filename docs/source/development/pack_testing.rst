@@ -270,4 +270,12 @@ Continuous Integration
 By default, the lint scripts mentioned above and tests for all the packs run
 on every commit to ``st2`` and ``StackStorm-Exchange``.
 
+Orquesta Workflow Tests
+-----------------------
+
+If your pack contains Orquesta workflows, you can also test workflow logic, branching, data flow,
+and error handling offline using ``orquesta-rehearse``.
+See :doc:`Orquesta Workflow Testing </orquesta/testing>` for details on writing YAML workflow test
+specs and running them with ``orquesta-rehearse``.
+
 .. _`st2sdk`: https://github.com/stackstorm/st2sdk
